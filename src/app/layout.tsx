@@ -27,7 +27,9 @@ export default function RootLayout({
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
+        {/* <header>this is header for prisma blog app.....</header> */}
         {children}
+        {/* <footer>this is footer for prisma blog app....</footer> */}
       </body>
     </html>
   );
